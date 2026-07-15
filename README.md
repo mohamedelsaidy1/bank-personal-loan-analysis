@@ -11,7 +11,18 @@ This project analyzes customer data to identify the key factors that influence p
 The bank offers personal loans to existing customers, but only a small percentage accept the offer. Instead of marketing to every customer, the bank wants to identify the customer segments with the highest probability of accepting a personal loan.
 
 ---
-
+## Dashboard Preview
+### Home_Page
+![Home_Page](screenshots/01_Home_Page.png)
+### Executive_Overview
+![Executive_Overview](screenshots/02_Executive_Overview.png)
+### Customer_Profile
+![Customer_Profile](screenshots/03_Customer_Profile.png)
+### Loan_Drivers
+![Loan_Drivers](screenshots/04_Loan_Drivers.png)
+### Business_Recommendations
+![Business_Recommendations](screenshots/05_Business_Recommendations.png)
+---
 
 ### 🏠 Home
 Navigation page for accessing all dashboard sections.
